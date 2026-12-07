@@ -1,10 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    Elevens lokala dashboard. Ligger medvetet INTE i learn-csharp-with-oskar.sln,
-    eftersom verktyget själv bygger och testar solutionen.
-    Starta med dashboard.cmd i repots rotmapp, eller:
-      dotnet run (med verktyg/Dashboard som projekt)
+    Hämtar nytt från läraren och löser merge-konflikter automatiskt.
+    Körs med hamta-nytt.cmd i repots rotmapp. Ligger medvetet INTE i
+    learn-csharp-with-oskar.sln.
   -->
   <PropertyGroup>
     <OutputType>Exe</OutputType>
