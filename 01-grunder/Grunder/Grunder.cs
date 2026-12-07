@@ -136,15 +136,10 @@ public static class Ovningar
     /// </summary>
     public static int AntalJamnaUppTill(int n)
     {
-        int antaljamnatal = 0;
-        for (int antal = 0; antal <= n; antal++)
-        {
-            if (antal % 2 == 0)
-            {
-                antaljamnatal++;
-            }
+        if (n % 2 == 0)
+        {ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppå
         }
-        return antaljamnatal;
+        return ;
     }
 
     /// <summary>
