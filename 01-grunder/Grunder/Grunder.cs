@@ -1,3 +1,5 @@
+using System.ComponentModel.Design;
+
 namespace Grunder;
 
 /// <summary>
@@ -26,7 +28,14 @@ public static class Ovningar
     public static int StorstAvTva(int a, int b)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        if (a > b)
+        {
+            return a;
+        }
+        else
+        {
+            return b;
+        }
     }
 
     /// <summary>
@@ -41,7 +50,15 @@ public static class Ovningar
     public static bool ArJamnt(int tal)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        if (tal % 2 == 0)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+
     }
 
     /// <summary>
@@ -62,9 +79,31 @@ public static class Ovningar
     public static string Betyg(int poang)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        if (poang >= 90 && poang <= 100)
+        {
+            return "A";
+        }
+        else if (poang >= 80 && poang <= 89)
+        {
+            return "B";
+        }
+        else if (poang >= 70 && poang <= 79)
+        {
+            return "C";
+        }
+        else if (poang >= 60 && poang <= 69)
+        {
+            return "D";
+        }
+        else if (poang >= 50 && poang <= 59)
+        {
+            return "E";
+        }
+        else
+        {
+            return "F";
+        }
     }
-
     // =====================================================================
     // DEL 2: LOOPAR (for / while)
     // =====================================================================
@@ -79,7 +118,12 @@ public static class Ovningar
     public static int SummaUppTill(int n)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        int summa = 0;
+        for (int tal = 1; tal <= n; tal++)
+        {
+            summa += tal;
+        }
+        return summa;
     }
 
     /// <summary>
@@ -92,8 +136,15 @@ public static class Ovningar
     /// </summary>
     public static int AntalJamnaUppTill(int n)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        int antaljamnatal = 0;
+        for (int antal = 0; antal <= n; antal++)
+        {
+            if (antal % 2 == 0)
+            {
+                antaljamnatal++;
+            }
+        }
+        return antaljamnatal;
     }
 
     /// <summary>
